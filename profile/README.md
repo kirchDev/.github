@@ -40,6 +40,6 @@
 ### Tooling
 
 - 📚 **[duxt](https://github.com/kirchDev/duxt)** — versioned, multi-repository documentation layer for Nuxt Content
-- 🚀 **[duxt-starter](https://github.com/kirchDev/duxt-starter)** — minimal Nuxt documentation site built on duxt; start with `nuxi init -t github:kirchDev/duxt-starter`
+- 🚀 **[duxt-starter](https://github.com/kirchDev/duxt/tree/main/starters/default)** — minimal Nuxt documentation site built on duxt; start with `npm create nuxt@latest my-docs -- -t gh:kirchDev/duxt/starters/default`
 - ✅ **[coverage-report](https://github.com/kirchDev/coverage-report)** — pull-request coverage reports from existing CI artifacts
 - 🧹 **[gitignore-sync](https://github.com/kirchDev/gitignore-sync)** — idempotent, managed `.gitignore` blocks
