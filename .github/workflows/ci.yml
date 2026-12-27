@@ -31,7 +31,12 @@ jobs:
 
       - name: Validate the skills configuration
         run: |
+          config=project/.tituskirch-skills.json
+          if [[ ! -e "$config" && ! -L "$config" ]]; then
+            config="$RUNNER_TEMP/skills-defaults.json"
+            printf '%s\n' '{}' > "$config"
+          fi
           jq -es -L skills/skills/meta/update-tituskirch-skills/templates \
             --slurpfile schema skills/tituskirch-skills.schema.json \
             'include "config-schema"; length == 1 and (.[0] | valid($schema[0]; $schema[0]))' \
-            project/.tituskirch-skills.json
+            "$config"
